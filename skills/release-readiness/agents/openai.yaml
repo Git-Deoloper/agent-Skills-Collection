@@ -1,0 +1,3 @@
+interface:
+  display_name: "Release Readiness"
+  short_description: "Audit an original software project before publishing"

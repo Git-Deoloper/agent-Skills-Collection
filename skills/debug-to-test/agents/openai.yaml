@@ -1,0 +1,3 @@
+interface:
+  display_name: "Debug To Test"
+  short_description: "Reproduce a software defect, isolate its root cause and add a minimal regression test"
